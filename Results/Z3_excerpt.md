@@ -49,4 +49,4 @@ unknown
 ```
 
 # Takeaway
-The Verus-compiled invariant is not easily translatable into source code, and Z3's answer (unknown, caused by how the exists quantifier in the invariant is treated) isn't as helpful in correcting the proof as a counterexample would be.  
+The Verus-compiled invariant is not easily translatable into source code, and Z3's answer ("unknown", caused by how the exists quantifier in the invariant is treated) isn't as helpful in correcting the proof as a counterexample would be.  
