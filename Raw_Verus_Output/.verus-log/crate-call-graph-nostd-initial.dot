@@ -1,0 +1,42 @@
+digraph M {
+  rankdir=LR;
+  node [shape="box"];
+  node_0 [margin=0.1, label="Crate\nbuggy", shape="component"]
+  node_146 [margin=0.1, label="Fun\nbuggy::find_max", shape="cds"]
+  node_147 [margin=0.1, label="FnDefImplPath\nbuggy::find_max", shape="component"]
+  node_148 [shape="point"]
+  node_149 [shape="point"]
+  node_150 [shape="point"]
+  node_151 [shape="point"]
+  node_152 [shape="point"]
+  node_153 [shape="point"]
+  node_155 [shape="point"]
+  node_156 [shape="point"]
+  node_157 [shape="point"]
+  node_158 [shape="point"]
+  node_159 [shape="point"]
+  node_160 [shape="point"]
+  node_161 [shape="point"]
+  node_162 [margin=0.1, label="Fun\nbuggy::main", shape="cds"]
+  node_163 [margin=0.1, label="FnDefImplPath\nbuggy::main", shape="component"]
+  node_923 [margin=0.1, label="ModuleReveal\nbuggy", shape="component"]
+
+  node_146 -> node_157
+  node_146 -> node_158
+  node_146 -> node_159
+  node_146 -> node_160
+  node_146 -> node_161
+  node_146 -> node_923
+  node_146 -> node_153
+  node_146 -> node_150
+  node_146 -> node_156
+  node_146 -> node_148
+  node_146 -> node_149
+  node_146 -> node_152
+  node_146 -> node_155
+  node_146 -> node_151
+  node_147 -> node_146
+  node_162 -> node_923
+  node_163 -> node_162
+  node_923 -> node_0
+}

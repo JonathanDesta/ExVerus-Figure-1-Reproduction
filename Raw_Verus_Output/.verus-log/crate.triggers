@@ -1,0 +1,698 @@
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 14327,
+        data: [
+            10487065660823436756,
+            5391313534134181,
+        ],
+        as_string: "seq.rs:1350:1: 1350:71 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 193544,
+                    data: [
+                        10487065660823436756,
+                        19296661000195697,
+                    ],
+                    as_string: "/Users/runner/work/verus/verus/source/builtin/src/lib.rs:2522:9: 2522:68 (#2804)",
+                },
+                "Unary(HeightTrigger, SpannedTyped { span: Span { raw_span: \"ANY\", id: 193541, data: [10487065660823436756, 5392005023868932], as_string: \"seq.rs:1354:40: 1354:44 (#0)\" }, typ: TypParam(\"A\"), x: Call(Fun(Fun(Path(vstd, [\"t%seq\" :: \"t%Seq\" :: \"index\"])), None), [TypParam(\"A\")], [SpannedTyped { span: Span { raw_span: \"ANY\", id: 193537, data: [10487065660823436756, 5392005023868929], as_string: \"seq.rs:1354:40: 1354:41 (#0)\" }, typ: Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"A\")], []), x: Var(VarIdent(\"s\", VirParam)) }, SpannedTyped { span: Span { raw_span: \"ANY\", id: 193539, data: [10487065660823436756, 5392013613803523], as_string: \"seq.rs:1354:42: 1354:43 (#0)\" }, typ: Int(Int), x: Var(VarIdent(\"i\", VirParam)) }]) })",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 194705,
+        data: [
+            10487065660823436756,
+            5427073431848984,
+        ],
+        as_string: "seq.rs:1649:17: 1649:68 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 194697,
+                    data: [
+                        10487065660823436756,
+                        5427232345638927,
+                    ],
+                    as_string: "seq.rs:1649:54: 1649:59 (#0)",
+                },
+                "vstd::seq::Seq::index(A&, s1!, i$)",
+            ),
+        ],
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 194702,
+                    data: [
+                        10487065660823436756,
+                        5427271000344600,
+                    ],
+                    as_string: "seq.rs:1649:63: 1649:68 (#0)",
+                },
+                "vstd::seq::Seq::index(A&, s2!, i$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 194705,
+        data: [
+            10487065660823436756,
+            5427073431848984,
+        ],
+        as_string: "seq.rs:1649:17: 1649:68 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 194697,
+                    data: [
+                        10487065660823436756,
+                        5427232345638927,
+                    ],
+                    as_string: "seq.rs:1649:54: 1649:59 (#0)",
+                },
+                "vstd::seq::Seq::index(A&, s1!, i$)",
+            ),
+        ],
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 194702,
+                    data: [
+                        10487065660823436756,
+                        5427271000344600,
+                    ],
+                    as_string: "seq.rs:1649:63: 1649:68 (#0)",
+                },
+                "vstd::seq::Seq::index(A&, s2!, i$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 14447,
+        data: [
+            10487065660823436756,
+            5426330402506621,
+        ],
+        as_string: "seq.rs:1645:1: 1645:70 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 194676,
+                    data: [
+                        10487065660823436756,
+                        5426716949563304,
+                    ],
+                    as_string: "seq.rs:1647:9: 1647:31 (#0)",
+                },
+                "BinaryOpr(ExtEq(false, Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"A\")], [])), SpannedTyped { span: Span { raw_span: \"ANY\", id: 194672, data: [10487065660823436756, 5426768489170848], as_string: \"seq.rs:1647:21: 1647:23 (#0)\" }, typ: Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"A\")], []), x: Var(VarIdent(\"s1\", VirParam)) }, SpannedTyped { span: Span { raw_span: \"ANY\", id: 194674, data: [10487065660823436756, 5426798553941927], as_string: \"seq.rs:1647:28: 1647:30 (#0)\" }, typ: Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"A\")], []), x: Var(VarIdent(\"s2\", VirParam)) })",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 195062,
+        data: [
+            10487065660823436756,
+            5437626166497715,
+        ],
+        as_string: "seq.rs:1711:17: 1711:70 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 195054,
+                    data: [
+                        10487065660823436756,
+                        5437785080287656,
+                    ],
+                    as_string: "seq.rs:1711:54: 1711:59 (#0)",
+                },
+                "vstd::seq::Seq::index(A&, s1!, i$)",
+            ),
+        ],
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 195059,
+                    data: [
+                        10487065660823436756,
+                        5437832324927923,
+                    ],
+                    as_string: "seq.rs:1711:65: 1711:70 (#0)",
+                },
+                "vstd::seq::Seq::index(A&, s2!, i$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 195062,
+        data: [
+            10487065660823436756,
+            5437626166497715,
+        ],
+        as_string: "seq.rs:1711:17: 1711:70 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 195054,
+                    data: [
+                        10487065660823436756,
+                        5437785080287656,
+                    ],
+                    as_string: "seq.rs:1711:54: 1711:59 (#0)",
+                },
+                "vstd::seq::Seq::index(A&, s1!, i$)",
+            ),
+        ],
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 195059,
+                    data: [
+                        10487065660823436756,
+                        5437832324927923,
+                    ],
+                    as_string: "seq.rs:1711:65: 1711:70 (#0)",
+                },
+                "vstd::seq::Seq::index(A&, s2!, i$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 14455,
+        data: [
+            10487065660823436756,
+            5436857367351573,
+        ],
+        as_string: "seq.rs:1707:1: 1707:75 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 195033,
+                    data: [
+                        10487065660823436756,
+                        5437265389244737,
+                    ],
+                    as_string: "seq.rs:1709:9: 1709:32 (#0)",
+                },
+                "BinaryOpr(ExtEq(true, Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"A\")], [])), SpannedTyped { span: Span { raw_span: \"ANY\", id: 195029, data: [10487065660823436756, 5437316928852280], as_string: \"seq.rs:1709:21: 1709:23 (#0)\" }, typ: Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"A\")], []), x: Var(VarIdent(\"s1\", VirParam)) }, SpannedTyped { span: Span { raw_span: \"ANY\", id: 195031, data: [10487065660823436756, 5437351288590656], as_string: \"seq.rs:1709:29: 1709:31 (#0)\" }, typ: Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"A\")], []), x: Var(VarIdent(\"s2\", VirParam)) })",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 6392,
+        data: [
+            10487065660823436756,
+            1881977360134180,
+        ],
+        as_string: "function.rs:185:1: 188:2 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 118611,
+                    data: [
+                        10487065660823436756,
+                        1882969497579699,
+                    ],
+                    as_string: "function.rs:192:20: 192:58 (#0)",
+                },
+                "Call(InternalFun(ClosureReq), [MutRef(TypParam(\"F\")), TypParam(\"Args\")], [SpannedTyped { span: Span { raw_span: \"ANY\", id: 118607, data: [10487065660823436756, 1883098346598572], as_string: \"function.rs:192:50: 192:51 (#0)\" }, typ: MutRef(TypParam(\"F\")), x: Var(VarIdent(\"f\", VirParam)) }, SpannedTyped { span: Span { raw_span: \"ANY\", id: 118609, data: [10487065660823436756, 1883111231500466], as_string: \"function.rs:192:53: 192:57 (#0)\" }, typ: TypParam(\"Args\"), x: Var(VarIdent(\"args\", VirParam)) }])",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 6397,
+        data: [
+            10487065660823436756,
+            1883880030646773,
+        ],
+        as_string: "function.rs:197:1: 201:2 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 118623,
+                    data: [
+                        10487065660823436756,
+                        1884657419727427,
+                    ],
+                    as_string: "function.rs:203:20: 203:65 (#0)",
+                },
+                "Call(InternalFun(ClosureEns), [MutRef(TypParam(\"F\")), TypParam(\"Args\")], [SpannedTyped { span: Span { raw_span: \"ANY\", id: 118617, data: [10487065660823436756, 1884781973778996], as_string: \"function.rs:203:49: 203:50 (#0)\" }, typ: MutRef(TypParam(\"F\")), x: Var(VarIdent(\"f\", VirParam)) }, SpannedTyped { span: Span { raw_span: \"ANY\", id: 118619, data: [10487065660823436756, 1884794858680890], as_string: \"function.rs:203:52: 203:56 (#0)\" }, typ: TypParam(\"Args\"), x: Var(VarIdent(\"args\", VirParam)) }, SpannedTyped { span: Span { raw_span: \"ANY\", id: 118621, data: [10487065660823436756, 1884820628484674], as_string: \"function.rs:203:58: 203:64 (#0)\" }, typ: Projection { trait_typ_args: [TypParam(\"F\"), TypParam(\"Args\")], trait_path: Path(core, [\"t%ops\" :: \"t%function\" :: \"t%FnOnce\"]), name: \"Output\" }, x: Var(VarIdent(\"output\", VirParam)) }])",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 6401,
+        data: [
+            10487065660823436756,
+            1885211470508836,
+        ],
+        as_string: "function.rs:208:1: 212:25 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 118643,
+                    data: [
+                        10487065660823436756,
+                        1885954499851125,
+                    ],
+                    as_string: "function.rs:214:20: 214:69 (#0)",
+                },
+                "Call(InternalFun(ClosureOpensInvariants), [MutRef(TypParam(\"F\")), TypParam(\"Args\"), TypParam(\"I\")], [SpannedTyped { span: Span { raw_span: \"ANY\", id: 118639, data: [10487065660823436756, 1886130593510254], as_string: \"function.rs:214:61: 214:62 (#0)\" }, typ: MutRef(TypParam(\"F\")), x: Var(VarIdent(\"f\", VirParam)) }, SpannedTyped { span: Span { raw_span: \"ANY\", id: 118641, data: [10487065660823436756, 1886143478412148], as_string: \"function.rs:214:64: 214:68 (#0)\" }, typ: TypParam(\"Args\"), x: Var(VarIdent(\"args\", VirParam)) }])",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 37043,
+        data: [
+            10487065660823436756,
+            9300274940283602,
+        ],
+        as_string: "std_specs/vec.rs:85:1: 85:70 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 296298,
+                    data: [
+                        10487065660823436756,
+                        9300708731980545,
+                    ],
+                    as_string: "std_specs/vec.rs:87:20: 87:35 (#0)",
+                },
+                "Call(Fun(Fun(Path(vstd, [\"t%std_specs\" :: \"t%vec\" :: \"spec_vec_len\"])), None), [TypParam(\"T\"), TypParam(\"A\")], [SpannedTyped { span: Span { raw_span: \"ANY\", id: 296296, data: [10487065660823436756, 9300764566555392], as_string: \"std_specs/vec.rs:87:33: 87:34 (#0)\" }, typ: Decorate(Ref, None, Datatype(Path(Path(alloc, [\"t%vec\" :: \"t%Vec\"])), [TypParam(\"T\"), TypParam(\"A\")], [])), x: Var(VarIdent(\"v\", VirParam)) }])",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 37264,
+        data: [
+            10487065660823436756,
+            9358398732713903,
+        ],
+        as_string: "std_specs/vec.rs:509:1: 509:70 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 297872,
+                    data: [
+                        10487065660823436756,
+                        9358931308658689,
+                    ],
+                    as_string: "std_specs/vec.rs:511:43: 511:70 (#0)",
+                },
+                "UnaryOpr(HasResolved(Datatype(Path(Path(alloc, [\"t%vec\" :: \"t%Vec\"])), [TypParam(\"T\"), Datatype(Path(Path(alloc, [\"t%alloc\" :: \"t%Global\"])), [], [])], [TraitImplPath(Path(alloc, [\"t%alloc\" :: \"impl&%3\"]))])), SpannedTyped { span: Span { raw_span: \"ANY\", id: 297870, data: [10487065660823436756, 9359030092906496], as_string: \"std_specs/vec.rs:511:66: 511:69 (#0)\" }, typ: Datatype(Path(Path(alloc, [\"t%vec\" :: \"t%Vec\"])), [TypParam(\"T\"), Datatype(Path(Path(alloc, [\"t%alloc\" :: \"t%Global\"])), [], [])], [TraitImplPath(Path(alloc, [\"t%alloc\" :: \"impl&%3\"]))]), x: Var(VarIdent(\"vec\", VirParam)) })",
+            ),
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 297878,
+                    data: [
+                        10487065660823436756,
+                        9359180416761906,
+                    ],
+                    as_string: "std_specs/vec.rs:512:13: 512:31 (#0)",
+                },
+                "Call(Fun(Fun(Path(vstd, [\"t%seq\" :: \"t%Seq\" :: \"index\"])), None), [TypParam(\"T\")], [SpannedTyped { span: Span { raw_span: \"ANY\", id: 297875, data: [10487065660823436756, 9359227661402159], as_string: \"std_specs/vec.rs:512:24: 512:28 (#0)\" }, typ: Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"T\")], []), x: Call(Fun(Fun(Path(vstd, [\"t%view\" :: \"t%View\" :: \"view\"])), Some((Fun(Path(vstd, [\"t%view\" :: \"impl&%8\" :: \"view\"])), [TypParam(\"T\"), Datatype(Path(Path(alloc, [\"t%alloc\" :: \"t%Global\"])), [], [])]))), [Datatype(Path(Path(alloc, [\"t%vec\" :: \"t%Vec\"])), [TypParam(\"T\"), Datatype(Path(Path(alloc, [\"t%alloc\" :: \"t%Global\"])), [], [])], [TraitImplPath(Path(alloc, [\"t%alloc\" :: \"impl&%3\"]))])], [SpannedTyped { span: Span { raw_span: \"ANY\", id: 297873, data: [10487065660823436756, 9359227661402158], as_string: \"std_specs/vec.rs:512:24: 512:27 (#0)\" }, typ: Datatype(Path(Path(alloc, [\"t%vec\" :: \"t%Vec\"])), [TypParam(\"T\"), Datatype(Path(Path(alloc, [\"t%alloc\" :: \"t%Global\"])), [], [])], [TraitImplPath(Path(alloc, [\"t%alloc\" :: \"impl&%3\"]))]), x: Var(VarIdent(\"vec\", VirParam)) }]) }, SpannedTyped { span: Span { raw_span: \"ANY\", id: 297876, data: [10487065660823436756, 9359249136238641], as_string: \"std_specs/vec.rs:512:29: 512:30 (#0)\" }, typ: Int(Int), x: Var(VarIdent(\"i\", VirParam)) }])",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 37267,
+        data: [
+            10487065660823436756,
+            9359326445650050,
+        ],
+        as_string: "std_specs/vec.rs:516:1: 516:65 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 297893,
+                    data: [
+                        10487065660823436756,
+                        19296661000195697,
+                    ],
+                    as_string: "/Users/runner/work/verus/verus/source/builtin/src/lib.rs:2522:9: 2522:68 (#5379)",
+                },
+                "Unary(HeightTrigger, SpannedTyped { span: Span { raw_span: \"ANY\", id: 297890, data: [10487065660823436756, 9359824661856440], as_string: \"std_specs/vec.rs:518:40: 518:42 (#0)\" }, typ: Datatype(Path(Path(vstd, [\"t%seq\" :: \"t%Seq\"])), [TypParam(\"T\")], []), x: Call(Fun(Fun(Path(vstd, [\"t%view\" :: \"t%View\" :: \"view\"])), Some((Fun(Path(vstd, [\"t%view\" :: \"impl&%8\" :: \"view\"])), [TypParam(\"T\"), Datatype(Path(Path(alloc, [\"t%alloc\" :: \"t%Global\"])), [], [])]))), [Datatype(Path(Path(alloc, [\"t%vec\" :: \"t%Vec\"])), [TypParam(\"T\"), Datatype(Path(Path(alloc, [\"t%alloc\" :: \"t%Global\"])), [], [])], [TraitImplPath(Path(alloc, [\"t%alloc\" :: \"impl&%3\"]))])], [SpannedTyped { span: Span { raw_span: \"ANY\", id: 297888, data: [10487065660823436756, 9359824661856439], as_string: \"std_specs/vec.rs:518:40: 518:41 (#0)\" }, typ: Datatype(Path(Path(alloc, [\"t%vec\" :: \"t%Vec\"])), [TypParam(\"T\"), Datatype(Path(Path(alloc, [\"t%alloc\" :: \"t%Global\"])), [], [])], [TraitImplPath(Path(alloc, [\"t%alloc\" :: \"impl&%3\"]))]), x: Var(VarIdent(\"v\", VirParam)) }]) })",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: true,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 34,
+        data: [
+            261432223738831548,
+            566935683259,
+        ],
+        as_string: "buggy.rs:9:9: 9:64 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 29,
+                    data: [
+                        261432223738831548,
+                        738734375092,
+                    ],
+                    as_string: "buggy.rs:9:49: 9:57 (#0)",
+                },
+                "vstd::seq::Seq::index(vstd::view::View::view(nums!), i$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 55,
+        data: [
+            261432223738831548,
+            846108557564,
+        ],
+        as_string: "buggy.rs:10:9: 10:64 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 50,
+                    data: [
+                        261432223738831548,
+                        1017907249397,
+                    ],
+                    as_string: "buggy.rs:10:49: 10:57 (#0)",
+                },
+                "vstd::seq::Seq::index(vstd::view::View::view(nums!), i$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 34,
+        data: [
+            261432223738831548,
+            566935683259,
+        ],
+        as_string: "buggy.rs:9:9: 9:64 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 29,
+                    data: [
+                        261432223738831548,
+                        738734375092,
+                    ],
+                    as_string: "buggy.rs:9:49: 9:57 (#0)",
+                },
+                "vstd::seq::Seq::index(vstd::view::View::view(old(nums!)), i$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 55,
+        data: [
+            261432223738831548,
+            846108557564,
+        ],
+        as_string: "buggy.rs:10:9: 10:64 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 50,
+                    data: [
+                        261432223738831548,
+                        1017907249397,
+                    ],
+                    as_string: "buggy.rs:10:49: 10:57 (#0)",
+                },
+                "vstd::seq::Seq::index(vstd::view::View::view(old(nums!)), i$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 96,
+        data: [
+            261432223738831548,
+            1743756722627,
+        ],
+        as_string: "buggy.rs:18:13: 18:58 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 91,
+                    data: [
+                        261432223738831548,
+                        1872605741500,
+                    ],
+                    as_string: "buggy.rs:18:43: 18:51 (#0)",
+                },
+                "vstd::seq::Seq::index(vstd::view::View::view(nums!), j$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 115,
+        data: [
+            261432223738831548,
+            1997159793150,
+        ],
+        as_string: "buggy.rs:19:13: 19:58 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 110,
+                    data: [
+                        261432223738831548,
+                        2126008812023,
+                    ],
+                    as_string: "buggy.rs:19:43: 19:51 (#0)",
+                },
+                "vstd::seq::Seq::index(vstd::view::View::view(nums!), j$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 96,
+        data: [
+            261432223738831548,
+            1743756722627,
+        ],
+        as_string: "buggy.rs:18:13: 18:58 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 91,
+                    data: [
+                        261432223738831548,
+                        1872605741500,
+                    ],
+                    as_string: "buggy.rs:18:43: 18:51 (#0)",
+                },
+                "vstd::seq::Seq::index(vstd::view::View::view(nums!), j$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
+ChosenTriggers {
+    module: Path(buggy, []),
+    span: Span {
+        raw_span: "ANY",
+        id: 115,
+        data: [
+            261432223738831548,
+            1997159793150,
+        ],
+        as_string: "buggy.rs:19:13: 19:58 (#0)",
+    },
+    triggers: [
+        [
+            (
+                Span {
+                    raw_span: "ANY",
+                    id: 110,
+                    data: [
+                        261432223738831548,
+                        2126008812023,
+                    ],
+                    as_string: "buggy.rs:19:43: 19:51 (#0)",
+                },
+                "vstd::seq::Seq::index(vstd::view::View::view(nums!), j$)",
+            ),
+        ],
+    ],
+    low_confidence: false,
+    manual: false,
+}
